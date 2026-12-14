@@ -1,0 +1,3 @@
+rule,dangerous,missed,paid_days,miss_rate,summers_paid
+Two days above 45.27,297,297,14,100.0,4
+One day at or above 45.27,297,294,27,99.0,7

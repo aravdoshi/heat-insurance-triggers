@@ -1,0 +1,9 @@
+city,threshold,type,estimated_from,percentile_in_own_city
+Ahmedabad,43.72,published,,99.53
+Barmer,45.0,published,,97.13
+Udaipur,41.5,published,,95.37
+Anand,43.0,published,,98.43
+Delhi,45.27,published,,99.15
+Surat,36.7,estimated,Ahmedabad,99.51
+Vadodara,43.8,estimated,Ahmedabad,99.53
+Surendranagar,43.8,estimated,Anand,98.38

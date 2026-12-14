@@ -1,0 +1,7 @@
+city,method,threshold,dangerous,missed,paid_days,miss_rate,summers_paid
+Surat,original,36.7,197,197,4,100.0,4
+Surat,detrended,36.94,197,197,2,100.0,2
+Vadodara,original,43.8,367,366,4,99.7,4
+Vadodara,detrended,43.8,367,366,5,99.7,4
+Surendranagar,original,43.8,175,175,21,100.0,10
+Surendranagar,detrended,43.88,175,175,21,100.0,10
